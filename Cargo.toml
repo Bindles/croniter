@@ -1,0 +1,17 @@
+[package]
+name = "croniter"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+authors = ["Bindles"]
+description = "Cron expression parsing and next/previous iteration shaped like croniter (6-field order has seconds last)."
+repository = "https://github.com/Bindles/croniter"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/croniter"
+readme = "README.md"
+keywords = ["rustports", "rust", "python"]
+categories = ["development-tools"]
+
+[dependencies]
+chrono = { version = "0.4", features = ["serde"] }
+thiserror = { version = "2" }
